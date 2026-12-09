@@ -1,20 +1,20 @@
 {
-  "name": "tsrkit_types",
-  "package": "tsrkit-types",
-  "version": "1.0.0",
-  "title": "مكتبة tsrkit_types — مكتبة tsrkit_types للغة APL للغة APL",
-  "description": "مكتبة tsrkit_types للغة APL. كلمات عربية للغة APL تلف حزمة tsrkit_types.",
-  "entry": "tsrkit_types_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tsrkit-types"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tsrkit_types"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tsrkit_types"
+ "name": "tsrkit_types",
+ "package": "tsrkit-types",
+ "version": "1.0.0",
+ "title": "مكتبة tsrkit_types للغة APL",
+ "description": "مكتبة tsrkit_types للغة APL. كلمات عربية للغة APL تلف حزمة tsrkit_types.",
+ "entry": "tsrkit_types_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tsrkit-types"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tsrkit_types"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tsrkit_types"
 }
