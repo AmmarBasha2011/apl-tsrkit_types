@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tsrkit_types للغة APL
 
 مكتبة tsrkit_types للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tsrkit_types`.
